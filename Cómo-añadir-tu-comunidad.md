@@ -1,6 +1,8 @@
 ¿Eres una comunidad tecnológica independiente en Sevilla y quieres formar parte de la familia #svqtech?
 
-1. Crea un PR en este repositorio con un fichero nuevo en la carpeta https://github.com/svqtech/web/tree/master/content/comunidades . Este fichero se llamará con el nombre de tu comunidad y tendrá como contenido:
+Crea un PR en este repositorio con:
+
+Un fichero nuevo en la carpeta https://github.com/svqtech/web/tree/master/content/comunidades . Este fichero se llamará con el nombre de tu comunidad y tendrá como contenido:
 
 ```
 ---
@@ -13,4 +15,4 @@ title: '$NOMBRE_DE_TU_COMUNIDAD'
 
 ```
 
-2. //TODO añadir icono al slide
+El icono de tu comunidad en la presentación: https://github.com/svqtech/web/blob/master/static/Portada%20SVQTech%20(logos%20transparentes).odp Sé comunitario y respeta los logos de otros. Se pueden recolocar y redimensionar, pero todos los logos deben tener la misma importancia y similar tamaño.
