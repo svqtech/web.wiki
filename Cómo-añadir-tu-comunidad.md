@@ -2,7 +2,7 @@
 
 Crea un PR en este repositorio con:
 
-Un fichero nuevo en la carpeta https://github.com/svqtech/web/tree/master/content/comunidades . Este fichero se llamará con el nombre de tu comunidad y tendrá como contenido:
+1. Un fichero nuevo en la carpeta https://github.com/svqtech/web/tree/master/content/comunidades . Este fichero se llamará con el nombre de tu comunidad y tendrá como contenido:
 
 ```
 ---
@@ -15,4 +15,4 @@ title: '$NOMBRE_DE_TU_COMUNIDAD'
 
 ```
 
-El icono de tu comunidad en la presentación: https://github.com/svqtech/web/blob/master/static/Portada%20SVQTech%20(logos%20transparentes).odp Sé comunitario y respeta los logos de otros. Se pueden recolocar y redimensionar, pero todos los logos deben tener la misma importancia y similar tamaño.
+2. El icono de tu comunidad en la presentación: https://github.com/svqtech/web/blob/master/static/Portada%20SVQTech%20(logos%20transparentes).odp Sé comunitario y respeta los logos de otros. Se pueden recolocar y redimensionar, pero todos los logos deben tener la misma importancia y similar tamaño.
